@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>3D Rotating Globe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scene">
+    <div class="globe" id="globe">
+      <div class="marker" style="--lat:20; --lon:78;" title="India"></div>
+      <div class="marker" style="--lat:40; --lon:-74;" title="New York"></div>
+      <div class="marker" style="--lat:-33; --lon:151;" title="Sydney"></div>
+    </div>
+  </div>
+
+  <div class="info" id="info">Click a marker</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
